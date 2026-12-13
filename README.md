@@ -1,7 +1,7 @@
 # Country Statistics – Variant 10
 
 ## Project Description
-Java application for analyzing country statistics using CSV data and SQLite database.
+Java application for analyzing country statistics using CSV data and a SQLite database.
 
 ## Technologies
 - Java 21
@@ -12,15 +12,15 @@ Java application for analyzing country statistics using CSV data and SQLite data
 
 ## Implemented Tasks
 
-1. Read country data from CSV file.
+1. Read country data from a CSV file.
 2. Create country objects.
-3. Create SQLite database with normalized tables (3NF).
+3. Create a SQLite database with normalized tables (3NF).
 4. Save 214 countries into the database.
-5. Calculate internet users percentage by subregion.
+5. Calculate the percentage of internet users by subregion.
 6. Find the country with the minimum number of internet users in Eastern Europe.
-7. Display countries with internet users percentage between 75% and 85%.
+7. Display countries with internet user percentages between 75% and 85%.
 8. Display the top 10 countries by population.
-9. Generate a graph of internet users percentage by subregion.
+9. Generate a graph of internet user percentage by subregion.
 
 ## Project Structure
 - `Country.java` – Country model.
@@ -39,4 +39,4 @@ Run the `Main.java` file from IntelliJ IDEA.
 - Graph saved as `SubregionStatistics.png`.
 
 ## Author
-Java Final Project – Variant 10
+Sourav Roy

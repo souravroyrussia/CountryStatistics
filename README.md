@@ -41,19 +41,20 @@ Run the `Main.java` file from IntelliJ IDEA.
 ## Author
 Sourav Roy
 
+
 ## Screenshots
 
 ### 1. Internet Users by Subregion
-Result screenshoot/01_Subregion_Statistics.jpg
+![Subregion Statistics](Result%20screenshot/01_Subregion_Statistics.jpg)
 
 ### 2. Minimum Internet Users in Eastern Europe
-![Minimum Eastern Europe](screenshots/02_Minimum_Eastern_Europe.webp)
+![Minimum Eastern Europe](Result%20screenshot/02_Minimum_Eastern_Europe.jpg)
 
 ### 3. Countries with 75%-85% Internet Users
-![Countries 75-85](screenshots/03_Countries_75_85.webp)
+![Countries 75-85](Result%20screenshot/03_Countries_75_85.jpg)
 
 ### 4. Internet Users Percentage Graph
-![Subregion Graph](screenshots/04_SubregionStatistics.png)
+![Subregion Graph](Result%20screenshot/04_SubregionStatistics.jpg)
 
 ### 5. Database – 214 Countries
-![Database Results](screenshots/05_Database_214_Countries.webp)
+![Database Results](Result%20screenshot/05_Database_214_Countries.jpg)

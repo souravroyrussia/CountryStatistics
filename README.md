@@ -44,7 +44,7 @@ Sourav Roy
 ## Screenshots
 
 ### 1. Internet Users by Subregion
-![Subregion Statistics](screenshots/01_Subregion_Statistics.webp)
+Result screenshoot/01_Subregion_Statistics.jpg
 
 ### 2. Minimum Internet Users in Eastern Europe
 ![Minimum Eastern Europe](screenshots/02_Minimum_Eastern_Europe.webp)

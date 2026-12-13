@@ -59,3 +59,11 @@ Sourav Roy
 
 ### 5. Database – 214 Countries
 ![Database Results](Result%20screenshoot/05_Database_214_Countries.jpg)
+
+### 6. Database Table Counts
+
+![Database Table Counts](Result%20screenshoot/06_Database_Table_Counts.jpg)
+
+### 7. Database Relationships
+
+![Database Relationships](Result%20screenshoot/07_Database_Relationships.jpg)
